@@ -9,3 +9,8 @@ Create a roster service with endpoints that allow other services and apps to pul
 * /cohorts/:id/students
 * /students
 * /students/:id
+
+Stack
+* node
+* express
+* sqlite
